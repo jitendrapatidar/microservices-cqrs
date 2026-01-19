@@ -1,0 +1,17 @@
+C:\JP\microservices-cqrs\Order.Application\obj\Debug\net9.0\ECom.Application.csproj.AssemblyReference.cache
+C:\JP\microservices-cqrs\Order.Application\obj\Debug\net9.0\ECom.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\JP\microservices-cqrs\Order.Application\obj\Debug\net9.0\ECom.Application.AssemblyInfoInputs.cache
+C:\JP\microservices-cqrs\Order.Application\obj\Debug\net9.0\ECom.Application.AssemblyInfo.cs
+C:\JP\microservices-cqrs\Order.Application\obj\Debug\net9.0\ECom.Application.csproj.CoreCompileInputs.cache
+C:\JP\microservices-cqrs\Order.Application\bin\Debug\net9.0\ECom.Application.deps.json
+C:\JP\microservices-cqrs\Order.Application\bin\Debug\net9.0\ECom.Application.dll
+C:\JP\microservices-cqrs\Order.Application\bin\Debug\net9.0\ECom.Application.pdb
+C:\JP\microservices-cqrs\Order.Application\bin\Debug\net9.0\ECom.Contracts.dll
+C:\JP\microservices-cqrs\Order.Application\bin\Debug\net9.0\ECom.Domain.dll
+C:\JP\microservices-cqrs\Order.Application\bin\Debug\net9.0\ECom.Contracts.pdb
+C:\JP\microservices-cqrs\Order.Application\bin\Debug\net9.0\ECom.Domain.pdb
+C:\JP\microservices-cqrs\Order.Application\obj\Debug\net9.0\ECom.App.88E9B89C.Up2Date
+C:\JP\microservices-cqrs\Order.Application\obj\Debug\net9.0\ECom.Application.dll
+C:\JP\microservices-cqrs\Order.Application\obj\Debug\net9.0\refint\ECom.Application.dll
+C:\JP\microservices-cqrs\Order.Application\obj\Debug\net9.0\ECom.Application.pdb
+C:\JP\microservices-cqrs\Order.Application\obj\Debug\net9.0\ref\ECom.Application.dll

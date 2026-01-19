@@ -1,0 +1,11 @@
+C:\JP\microservices-cqrs\Order.Contracts\bin\Debug\net9.0\Order.Contracts.deps.json
+C:\JP\microservices-cqrs\Order.Contracts\bin\Debug\net9.0\Order.Contracts.dll
+C:\JP\microservices-cqrs\Order.Contracts\bin\Debug\net9.0\Order.Contracts.pdb
+C:\JP\microservices-cqrs\Order.Contracts\obj\Debug\net9.0\Order.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+C:\JP\microservices-cqrs\Order.Contracts\obj\Debug\net9.0\Order.Contracts.AssemblyInfoInputs.cache
+C:\JP\microservices-cqrs\Order.Contracts\obj\Debug\net9.0\Order.Contracts.AssemblyInfo.cs
+C:\JP\microservices-cqrs\Order.Contracts\obj\Debug\net9.0\Order.Contracts.csproj.CoreCompileInputs.cache
+C:\JP\microservices-cqrs\Order.Contracts\obj\Debug\net9.0\Order.Contracts.dll
+C:\JP\microservices-cqrs\Order.Contracts\obj\Debug\net9.0\refint\Order.Contracts.dll
+C:\JP\microservices-cqrs\Order.Contracts\obj\Debug\net9.0\Order.Contracts.pdb
+C:\JP\microservices-cqrs\Order.Contracts\obj\Debug\net9.0\ref\Order.Contracts.dll

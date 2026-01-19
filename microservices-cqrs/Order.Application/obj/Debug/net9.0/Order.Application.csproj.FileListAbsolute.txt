@@ -1,0 +1,17 @@
+C:\JP\microservices-cqrs\Order.Application\bin\Debug\net9.0\Order.Application.deps.json
+C:\JP\microservices-cqrs\Order.Application\bin\Debug\net9.0\Order.Application.dll
+C:\JP\microservices-cqrs\Order.Application\bin\Debug\net9.0\Order.Application.pdb
+C:\JP\microservices-cqrs\Order.Application\obj\Debug\net9.0\Order.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\JP\microservices-cqrs\Order.Application\obj\Debug\net9.0\Order.Application.AssemblyInfoInputs.cache
+C:\JP\microservices-cqrs\Order.Application\obj\Debug\net9.0\Order.Application.AssemblyInfo.cs
+C:\JP\microservices-cqrs\Order.Application\obj\Debug\net9.0\Order.Application.csproj.CoreCompileInputs.cache
+C:\JP\microservices-cqrs\Order.Application\obj\Debug\net9.0\Order.Application.dll
+C:\JP\microservices-cqrs\Order.Application\obj\Debug\net9.0\refint\Order.Application.dll
+C:\JP\microservices-cqrs\Order.Application\obj\Debug\net9.0\Order.Application.pdb
+C:\JP\microservices-cqrs\Order.Application\obj\Debug\net9.0\ref\Order.Application.dll
+C:\JP\microservices-cqrs\Order.Application\bin\Debug\net9.0\Order.Contracts.dll
+C:\JP\microservices-cqrs\Order.Application\bin\Debug\net9.0\Order.Domain.dll
+C:\JP\microservices-cqrs\Order.Application\bin\Debug\net9.0\Order.Contracts.pdb
+C:\JP\microservices-cqrs\Order.Application\bin\Debug\net9.0\Order.Domain.pdb
+C:\JP\microservices-cqrs\Order.Application\obj\Debug\net9.0\Order.Application.csproj.AssemblyReference.cache
+C:\JP\microservices-cqrs\Order.Application\obj\Debug\net9.0\Order.Ap.8554589A.Up2Date

@@ -1,0 +1,11 @@
+C:\JP\microservices-cqrs\Order.Domain\bin\Debug\net9.0\Order.Domain.deps.json
+C:\JP\microservices-cqrs\Order.Domain\bin\Debug\net9.0\Order.Domain.dll
+C:\JP\microservices-cqrs\Order.Domain\bin\Debug\net9.0\Order.Domain.pdb
+C:\JP\microservices-cqrs\Order.Domain\obj\Debug\net9.0\Order.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\JP\microservices-cqrs\Order.Domain\obj\Debug\net9.0\Order.Domain.AssemblyInfoInputs.cache
+C:\JP\microservices-cqrs\Order.Domain\obj\Debug\net9.0\Order.Domain.AssemblyInfo.cs
+C:\JP\microservices-cqrs\Order.Domain\obj\Debug\net9.0\Order.Domain.csproj.CoreCompileInputs.cache
+C:\JP\microservices-cqrs\Order.Domain\obj\Debug\net9.0\Order.Domain.dll
+C:\JP\microservices-cqrs\Order.Domain\obj\Debug\net9.0\refint\Order.Domain.dll
+C:\JP\microservices-cqrs\Order.Domain\obj\Debug\net9.0\Order.Domain.pdb
+C:\JP\microservices-cqrs\Order.Domain\obj\Debug\net9.0\ref\Order.Domain.dll
