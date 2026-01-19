@@ -31,22 +31,27 @@ Program.cs
 builder.Services.AddMediatR(cfg =>
     cfg.RegisterServicesFromAssembly(typeof(CreateOrderCommand).Assembly));
 
-// Db
+# Db
+
 builder.Services.AddDbContext<ECommDbContext>(options =>
     options.UseSqlServer(
         builder.Configuration.GetConnectionString("DefaultConnection")));
 
-// MediatR
+# MediatR
+
 builder.Services.AddMediatR(cfg => cfg.RegisterServicesFromAssembly(typeof(CreateOrderCommand).Assembly));
 
-// Fluent Validation
+# Fluent Validation
+
 builder.Services.AddValidatorsFromAssembly(typeof(Validator).Assembly);
 
-// Pipeline
+# Pipeline
+
 builder.Services.AddTransient(typeof(IPipelineBehavior<,>), typeof(ValidationBehavior<,>));
 builder.Services.AddTransient(typeof(IPipelineBehavior<,>), typeof(LoggingBehavior<,>));
 builder.Services.AddScoped<IOrderService, OrderService>();
-// Repository
+
+# Repository
 builder.Services.AddScoped<IOrderRepository, OrderRepository>();
 
 
